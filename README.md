@@ -99,6 +99,7 @@ Long runs print a progress line at regular intervals. Stages that support shardi
 | `phase3_figures.py` | blocking versus load, staleness and signalling, ablations |
 | `phase3_fig_ladder.py` | blocking ratio of the best learner to successively stronger baselines |
 | `phase3_figures_extra.py` | blocking versus τ, blocking decomposition, deviation analysis, training curves, budget and horizon checks |
+| `phase3_figures_relative.py` | blocking versus τ on a logarithmic scale; blocking relative to KSP-AM-FF versus load |
 
 All figures are written as PNG (600 dpi) and PDF.
 
